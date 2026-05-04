@@ -1,0 +1,24 @@
+{
+  "name": "standdown",
+  "version": "0.1.0",
+  "description": "Stand-down compliance module for cashback browser extensions. Honors afsrc=1 and per-network affiliate parameters/redirector domains so you don't accidentally hijack another publisher's attribution.",
+  "type": "module",
+  "main": "standdown.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "affiliate-marketing",
+    "compliance",
+    "cashback",
+    "browser-extension",
+    "chrome-extension",
+    "manifest-v3"
+  ],
+  "license": "MIT",
+  "author": "Shotai, LLC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Robux-Rewards/standdown.git"
+  }
+}
